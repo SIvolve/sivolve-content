@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "week": "2026-W49",
+  "timezone": "Australia/Melbourne",
+  "status": "published",
+  "generated_at": "2026-11-29T21:15:51.645638+00:00",
+  "questions": [
+    {
+      "id": "A1PBI04",
+      "kk": "Population-Based Physical Activity Initiatives",
+      "domain": "Stakeholders",
+      "difficulty": "Foundation",
+      "q": "Which statement best describes intersectoral collaboration?",
+      "options": [
+        "One participant completing several activities",
+        "One organisation delivering a program without support",
+        "A program focusing only on individual motivation and personal knowledge",
+        "Different sectors working together towards a shared physical activity goal"
+      ],
+      "answer": 3,
+      "feedback": "Intersectoral collaboration involves different sectors or organisations combining resources, expertise and support towards a common goal."
+    },
+    {
+      "id": "A1SEM10",
+      "kk": "Social-Ecological Model",
+      "domain": "Social environment",
+      "difficulty": "Application",
+      "q": "A community program pairs new participants with walking buddies who provide encouragement. Which component is primarily targeted?",
+      "options": [
+        "Individual",
+        "Social environment",
+        "Physical environment",
+        "Policy"
+      ],
+      "answer": 1,
+      "feedback": "Encouragement and support from other people target the social environment."
+    },
+    {
+      "id": "T11",
+      "kk": "Sports Technology & Media",
+      "domain": "Motivation & gamification",
+      "difficulty": "Application",
+      "q": "A fitness app awards points for completing activity goals. Which outcome is most likely?",
+      "options": [
+        "Gamification guarantees long-term participation because points and rewards motivate all participants in every situation.",
+        "Points remove all access barriers.",
+        "Gamification may increase engagement for some participants, but it will not motivate everyone equally.",
+        "Competition always improves confidence."
+      ],
+      "answer": 2,
+      "feedback": "Gamification can support motivation and engagement, but individual responses vary and some people may find comparisons discouraging.",
+      "sources": [
+        {
+          "organisation": "Peer-reviewed systematic review",
+          "title": "Digital health apps with and without gamification",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11701442/"
+        }
+      ]
+    },
+    {
+      "id": "I34",
+      "kk": "Injuries & Safety",
+      "domain": "Responsibility & sporting systems",
+      "difficulty": "SAC-style",
+      "q": "An elite athlete has immediate access to medical staff and specialist rehabilitation technology after injury, while a community athlete has limited local services. Which conclusion best reflects this comparison?",
+      "options": [
+        "Injury management resources can vary considerably between sporting settings.",
+        "Community athletes experience less serious injuries.",
+        "Elite injury-management strategies are automatically appropriate for every community club.",
+        "Access to support has no influence on recovery."
+      ],
+      "answer": 0,
+      "feedback": "Access to specialist rehabilitation and recovery resources can vary considerably between elite and community sporting settings."
+    },
+    {
+      "id": "T31",
+      "kk": "Sports Technology & Media",
+      "domain": "Media data & causation",
+      "difficulty": "Stimulus",
+      "q": "A women's competition receives more media coverage over three years. During the same period, spectator awareness and junior registrations also rise. What is the best interpretation?",
+      "options": [
+        "Media coverage is proven to be the only cause of increased registrations because awareness and participation rose during the same period.",
+        "Junior registrations must have increased because sponsorship increased.",
+        "The variables increased together, but the information does not prove that media coverage caused every change.",
+        "The data prove that all gender-equity barriers were removed."
+      ],
+      "answer": 2,
+      "feedback": "The data show an association, not proof of causation. Other changes may also have influenced awareness and registrations."
+    },
+    {
+      "id": "A1BEN08",
+      "kk": "Benefits of Regular Participation in Movement",
+      "domain": "Emotional benefits",
+      "difficulty": "Foundation",
+      "q": "Which benefit best reflects improved emotional health and wellbeing?",
+      "options": [
+        "Improved aerobic fitness and physical functioning",
+        "Greater sense of belonging to a community group and shared purpose",
+        "Improved concentration and information processing",
+        "Improved mood and ability to regulate emotional responses"
+      ],
+      "answer": 3,
+      "feedback": "Physical activity can support mood regulation and the management of emotional responses, improving emotional health and wellbeing.",
+      "sources": [
+        {
+          "organisation": "Victorian Better Health Channel",
+          "title": "Sport, physical activity and our health",
+          "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/sports-and-physical-activity"
+        },
+        {
+          "organisation": "Australian Sports Commission",
+          "title": "Social and Mental Wellbeing – Clearinghouse",
+          "url": "https://www.ausport.gov.au/clearinghouse/evidence/value-and-benefits/social-and-mental-wellbeing"
+        }
+      ]
+    },
+    {
+      "id": "GE12",
+      "kk": "Gender Equity in Sport",
+      "domain": "Gender pay gap",
+      "difficulty": "Application",
+      "q": "When comparing gender pay in sport, why is it important to identify what type of earnings are being compared?",
+      "options": [
+        "All forms of sporting income are equivalent because they contribute to an athlete's financial support.",
+        "Prize money is the only meaningful measure.",
+        "Only professional athletes receive sporting income.",
+        "Annual salary, pay per match, prize money and sponsorship measure different aspects of sporting income."
+      ],
+      "answer": 3,
+      "feedback": "A valid comparison must identify the measure being used because annual earnings, match payments, prize money and sponsorship are not equivalent."
+    },
+    {
+      "id": "A1AS32",
+      "kk": "Assessment of Physical Activity and Sedentary Behaviour",
+      "domain": "Stimulus interpretation",
+      "difficulty": "Stimulus",
+      "q": "Study D: a PE department wants to examine student activity levels, lesson context and teacher behaviour during classes. Which method is most appropriate?",
+      "options": [
+        "Pedometer only",
+        "Population recall survey",
+        "SOPLAY observation across a free-play playground setting rather than within the structured PE lesson",
+        "SOFIT observation during PE lessons"
+      ],
+      "answer": 3,
+      "feedback": "SOFIT is specifically designed to assess activity levels, lesson context and teacher behaviour during Physical Education lessons.",
+      "sources": [
+        {
+          "organisation": "Thomas L. McKenzie, original developer of SOFIT/SOPLAY",
+          "title": "Systematic observation research: SOFIT and SOPLAY — original author overview",
+          "url": "https://thomckenzie.com/useful-tools/observation/"
+        }
+      ]
+    },
+    {
+      "id": "A1PA13",
+      "kk": "Types of Physical Activity",
+      "domain": "Applied classification",
+      "difficulty": "Application",
+      "q": "A student walks 18 minutes from home to the railway station each morning. What is the main type of physical activity?",
+      "options": [
+        "Transportation",
+        "Planned exercise",
+        "Recreation",
+        "Play"
+      ],
+      "answer": 0,
+      "feedback": "The purpose of the walking is to travel from home to another destination, so it is transportation."
+    },
+    {
+      "id": "GE08",
+      "kk": "Gender Equity in Sport",
+      "domain": "Measuring progress",
+      "difficulty": "Foundation",
+      "q": "Why are participation numbers alone insufficient to judge gender equity?",
+      "options": [
+        "Participation data cannot show any useful information.",
+        "Gender equity only concerns coaching.",
+        "Equal participation automatically proves equal opportunity.",
+        "Equity also involves resources, pay, treatment, leadership and influence over decisions."
+      ],
+      "answer": 3,
+      "feedback": "Higher participation can show progress, but gender equity also requires examining pay, resources, treatment, leadership and decision-making influence."
+    }
+  ]
+}
