@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "week": "2026-W50",
+  "timezone": "Australia/Melbourne",
+  "status": "published",
+  "generated_at": "2026-12-06T21:14:38.931349+00:00",
+  "questions": [
+    {
+      "id": "GE20",
+      "kk": "Gender Equity in Sport",
+      "domain": "Facilities & participation",
+      "difficulty": "Application",
+      "q": "A club builds new change rooms for women but continues to give women's teams the least suitable training times. What is the best evaluation?",
+      "options": [
+        "The club has achieved full gender equity because new facilities automatically resolve scheduling, culture and participation barriers.",
+        "Training times cannot influence participation.",
+        "Facilities matter but organisational decisions do not.",
+        "The new facility may improve access and comfort, but scheduling still creates a participation barrier."
+      ],
+      "answer": 3,
+      "feedback": "Infrastructure can remove one barrier, but gender equity also depends on how opportunities such as training times are allocated."
+    },
+    {
+      "id": "A1GL15",
+      "kk": "Physical Activity and Sedentary Behaviour Guidelines",
+      "domain": "Young people 5–17",
+      "difficulty": "Application",
+      "q": "A 16-year-old completes 60 minutes of MVPA daily but has 3.5 hours of recreational screen time each day. Which conclusion is most accurate?",
+      "options": [
+        "The student meets both the activity and sedentary screen-time recommendations.",
+        "The student is physically inactive because recreational screen time is high.",
+        "The student meets the daily MVPA recommendation but exceeds the recreational screen-time recommendation.",
+        "The student cannot be classified because physical activity and screen time cannot be considered together."
+      ],
+      "answer": 2,
+      "feedback": "The student meets the 60-minute MVPA recommendation but exceeds the limit of 2 hours of sedentary recreational screen time per day.",
+      "sources": [
+        {
+          "organisation": "Australian Government Department of Health, Disability and Ageing",
+          "title": "Recommendations for children and young people (5 to 17 years)",
+          "url": "https://www.health.gov.au/topics/physical-activity-and-exercise/physical-activity-and-exercise-guidelines-for-all-australians/recommendations-for-children-and-young-people-5-to-17-years"
+        }
+      ]
+    },
+    {
+      "id": "H03",
+      "kk": "Hormonal Considerations",
+      "domain": "Hormones & menstrual cycle",
+      "difficulty": "Foundation",
+      "q": "What occurs during ovulation?",
+      "options": [
+        "The lining of the uterus is shed.",
+        "An egg is released from an ovary.",
+        "Progesterone immediately reaches its lowest level.",
+        "Menstruation begins at the same time."
+      ],
+      "answer": 1,
+      "feedback": "Ovulation involves the release of an egg from the ovary.",
+      "sources": [
+        {
+          "organisation": "Better Health Channel",
+          "title": "The menstrual cycle",
+          "url": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/menstrual-cycle"
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "kk": "Coaching",
+      "domain": "Local, national & global perspectives",
+      "difficulty": "Application",
+      "q": "Which is the best example of a national-level coaching response?",
+      "options": [
+        "A local club adopts a safeguarding policy and requires every coach to follow its communication, supervision and reporting procedures.",
+        "A parent gives feedback after a game.",
+        "A national sporting organisation develops coach education and safeguarding guidance for clubs across the country.",
+        "One athlete changes their personal goal."
+      ],
+      "answer": 2,
+      "feedback": "National sporting organisations can set expectations, education and safeguarding guidance that support more consistent coaching standards across regions."
+    },
+    {
+      "id": "SIU2N018",
+      "kk": "Hormonal Considerations",
+      "domain": "Privacy, individual support and participation",
+      "difficulty": "SAC-style",
+      "q": "A sporting club proposes collecting menstrual-cycle predictions in a shared team spreadsheet and automatically reducing training intensity for everyone in the same predicted phase. Several athletes say they are uncomfortable disclosing this information, while their symptoms vary widely. What is the strongest response?",
+      "options": [
+        "Retain the cycle-phase approach but remove athletes’ names from the spreadsheet, allowing coaches to prescribe one program to each predicted phase.",
+        "Collect information privately from each athlete, then use predicted cycle phase as the primary basis for setting their weekly training load.",
+        "Use confidential, voluntary symptom reporting and offer individual adjustments based on athletes’ experiences rather than predicted cycle phases.",
+        "Use a termly anonymous survey instead of individual reporting, then stop offering individual adjustments because athletes have different experiences."
+      ],
+      "answer": 2,
+      "feedback": "Menstrual experiences vary within and between individuals, and app predictions do not establish how a person will feel or perform. Respecting privacy, consent and individual symptoms supports inclusion without imposing blanket restrictions.",
+      "sources": [
+        {
+          "organisation": "Australian Sports Commission Clearinghouse",
+          "title": "The menstrual cycle",
+          "url": "https://www.ausport.gov.au/clearinghouse/evidence/women-in-sport/factors/menstrual-cycle"
+        },
+        {
+          "organisation": "Australian Sports Commission",
+          "title": "Supporting athletes experiencing menstruation",
+          "url": "https://www.ausport.gov.au/coaching/community/education/coaching-women-and-girls/resources/supporting-athletes-experiencing-menstruation"
+        },
+        {
+          "organisation": "Office of the Australian Information Commissioner",
+          "title": "Australian Privacy Principles guidelines: consent",
+          "url": "https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines/chapter-b-key-concepts"
+        }
+      ]
+    },
+    {
+      "id": "A1PT03",
+      "kk": "Prevalence and Trends of Physical Activity, Physical Inactivity and Sedentary Behaviour",
+      "domain": "Core concepts",
+      "difficulty": "Foundation",
+      "q": "Which statement correctly distinguishes physical inactivity from sedentary behaviour?",
+      "options": [
+        "Physical inactivity refers only to people who complete no moderate or vigorous movement and remain seated for most of every waking day.",
+        "Sedentary behaviour means a person has failed to meet every physical activity recommendation.",
+        "Physical inactivity involves not meeting physical activity guidelines, while sedentary behaviour involves prolonged low-energy sitting or lying while awake.",
+        "Physical inactivity and sedentary behaviour describe exactly the same behaviour."
+      ],
+      "answer": 2,
+      "feedback": "A person can fail to meet physical activity guidelines, be highly sedentary, or experience both. The concepts are related but not identical.",
+      "sources": [
+        {
+          "organisation": "Victoria Department of Health",
+          "title": "Physical activity",
+          "url": "https://www.health.vic.gov.au/preventive-health/physical-activity"
+        }
+      ]
+    },
+    {
+      "id": "C31",
+      "kk": "Coaching",
+      "domain": "Safeguarding & professional boundaries",
+      "difficulty": "Stimulus",
+      "q": "A club requires all junior-team communication to occur through an approved group platform visible to parents and relevant officials. What is the main safeguarding benefit?",
+      "options": [
+        "It prevents athletes from ever speaking directly with coaches.",
+        "It guarantees that no safeguarding issue can occur as long as parents can view every message exchanged on the platform.",
+        "It creates transparent professional communication and reduces opportunities for secret one-to-one contact.",
+        "It removes the need for reporting procedures."
+      ],
+      "answer": 2,
+      "feedback": "Transparent communication channels support professional boundaries, although they do not replace broader safeguarding systems.",
+      "sources": [
+        {
+          "organisation": "Sport Integrity Australia",
+          "title": "Safeguarding Children and Young People Policy overview",
+          "url": "https://www.sportintegrity.gov.au/what-we-do/national-integrity-framework/safeguarding-children-and-young-people-policy-overview"
+        },
+        {
+          "organisation": "Tennis Australia",
+          "title": "Safeguarding for Competitive Play",
+          "url": "https://www.tennis.com.au/compete/getting-started/safeguarding"
+        }
+      ]
+    },
+    {
+      "id": "GE06",
+      "kk": "Gender Equity in Sport",
+      "domain": "Decision-making representation",
+      "difficulty": "Foundation",
+      "q": "Why does representation on sporting boards and committees matter?",
+      "options": [
+        "These bodies influence funding, facilities, policies and priorities that shape sporting opportunities.",
+        "Board members only organise social events.",
+        "Leadership representation affects performance but not access.",
+        "Boards do not influence resource allocation."
+      ],
+      "answer": 0,
+      "feedback": "Decision-making bodies influence policies, resources, facilities and priorities, so representation can affect whose needs and experiences are considered.",
+      "sources": [
+        {
+          "organisation": "Australian Sports Commission",
+          "title": "Leadership and governance",
+          "url": "https://www.ausport.gov.au/clearinghouse/evidence/women-in-sport/equity/leadership-and-governance"
+        },
+        {
+          "organisation": "Australian Sports Commission",
+          "title": "Women in sport",
+          "url": "https://www.ausport.gov.au/clearinghouse/evidence/women-in-sport"
+        }
+      ]
+    },
+    {
+      "id": "A1HRF11",
+      "kk": "Health-Related Fitness Components",
+      "domain": "Muscular endurance",
+      "difficulty": "Application",
+      "q": "A student completes repeated push-ups for several minutes. Which fitness component is being used most directly?",
+      "options": [
+        "Aerobic power",
+        "Muscular strength",
+        "Muscular endurance",
+        "Flexibility"
+      ],
+      "answer": 2,
+      "feedback": "Repeated push-ups require the muscles to continue contracting against resistance, which relies on muscular endurance.",
+      "sources": [
+        {
+          "organisation": "American College of Sports Medicine",
+          "title": "Components of Fitness: 2026 roundtable summary",
+          "url": "https://acsm.org/science-spotlight-late-august-2026/"
+        },
+        {
+          "organisation": "NCBI Bookshelf / StatPearls",
+          "title": "Exercise Physiology",
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482280/"
+        }
+      ]
+    },
+    {
+      "id": "A1GL29",
+      "kk": "Physical Activity and Sedentary Behaviour Guidelines",
+      "domain": "Stimulus interpretation",
+      "difficulty": "Stimulus",
+      "q": "Profile: Mia, 15 — 65 minutes MVPA daily; vigorous and strengthening activity on 3 days; 90 minutes recreational screen time daily. Which conclusion is best?",
+      "options": [
+        "Mia meets the listed physical activity and recreational screen-time recommendations for her age.",
+        "Mia is physically inactive because using a screen every day automatically means the activity guideline cannot be met",
+        "Mia must complete all 65 minutes in one continuous session.",
+        "Mia exceeds the recreational screen-time recommendation."
+      ],
+      "answer": 0,
+      "feedback": "Mia reaches at least 60 minutes of MVPA daily, includes vigorous and strengthening activity on 3 days, and stays below 2 hours of recreational screen time.",
+      "sources": [
+        {
+          "organisation": "Australian Government Department of Health, Disability and Ageing",
+          "title": "Recommendations for children and young people (5 to 17 years)",
+          "url": "https://www.health.gov.au/topics/physical-activity-and-exercise/physical-activity-and-exercise-guidelines-for-all-australians/recommendations-for-children-and-young-people-5-to-17-years"
+        }
+      ]
+    }
+  ]
+}
