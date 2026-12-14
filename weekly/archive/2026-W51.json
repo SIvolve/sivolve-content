@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "week": "2026-W51",
+  "timezone": "Australia/Melbourne",
+  "status": "published",
+  "generated_at": "2026-12-14T04:21:18.788575+00:00",
+  "questions": [
+    {
+      "id": "P28",
+      "kk": "Psychological Skills & Sleep",
+      "domain": "Sleep monitoring",
+      "difficulty": "SAC-style",
+      "q": "A sporting academy introduces wearable devices that estimate sleep duration, sleep quality and readiness. Coaches plan to use the readiness score to determine each athlete's training load. Which evaluation is most appropriate?",
+      "options": [
+        "The score should replace all communication with athletes.",
+        "The technology guarantees accurate training prescription.",
+        "The data may support individualised decisions, but should be interpreted alongside athlete feedback and other performance information.",
+        "Every athlete with the same readiness score should complete an identical program."
+      ],
+      "answer": 2,
+      "feedback": "Monitoring technology can provide useful information, but estimates have limitations and should not replace individual assessment.",
+      "sources": [
+        {
+          "organisation": "Australian Institute of Sport",
+          "title": "I want to track my sleep",
+          "url": "https://www.ausport.gov.au/ais/gmr/mental_performance_in_competition/science/wearables/scenario/i-want-to-track-my-sleep"
+        },
+        {
+          "organisation": "Australian Institute of Sport",
+          "title": "How accurate are wearables?",
+          "url": "https://www.ausport.gov.au/ais/gmr/mental_performance_in_competition/science/wearables/accurate"
+        },
+        {
+          "organisation": "Australian Institute of Sport",
+          "title": "Wearable Technologies",
+          "url": "https://www.ausport.gov.au/ais/gmr/mental_performance_in_competition/science/wearables"
+        }
+      ]
+    },
+    {
+      "id": "A1SC01",
+      "kk": "Sociocultural Enablers and Barriers",
+      "domain": "Core concepts",
+      "difficulty": "Foundation",
+      "q": "Which statement best describes a sociocultural enabler of physical activity?",
+      "options": [
+        "A social or cultural influence that increases motivation, opportunity or access to participate",
+        "A personal injury that prevents a person from exercising for several weeks",
+        "A fitness adaptation that improves performance during physical activity",
+        "A measurement tool used to record physical activity participation"
+      ],
+      "answer": 0,
+      "feedback": "A sociocultural enabler is a social or cultural influence that encourages participation by increasing motivation, opportunity or access."
+    },
+    {
+      "id": "GE27",
+      "kk": "Gender Equity in Sport",
+      "domain": "Ethical strategies",
+      "difficulty": "Application",
+      "q": "A club finds that women's teams receive less access to accredited coaches. Which response is most ethical?",
+      "options": [
+        "Keep the current allocation because it reflects tradition.",
+        "Give accredited coaches to the highest-profile men's team because performance potential should always outweigh gender-equity concerns in allocation.",
+        "Review coach allocation transparently and ensure access is based on relevant sporting needs rather than gender.",
+        "Ask athletes to organise their own coaching."
+      ],
+      "answer": 2,
+      "feedback": "An ethical strategy should address the identified inequity through transparent, relevant and fair allocation processes."
+    },
+    {
+      "id": "P01",
+      "kk": "Psychological Skills & Sleep",
+      "domain": "Confidence & self-efficacy",
+      "difficulty": "Foundation",
+      "q": "Which statement best describes confidence in relation to physical activity and sport?",
+      "options": [
+        "The ability to maintain the same training load in every situation.",
+        "Belief in your ability to succeed or perform effectively.",
+        "The amount of enjoyment gained from an activity.",
+        "The ability to ignore feedback from others."
+      ],
+      "answer": 1,
+      "feedback": "Confidence involves belief in your ability to succeed. It can influence whether someone is willing to begin, continue or perform an activity.",
+      "sources": [
+        {
+          "organisation": "Exercise and Sports Science Australia / Sports Medicine",
+          "title": "Performance Under Pressure in Sport: An Exercise and Sports Science Australia (ESSA) position statement",
+          "url": "https://link.springer.com/article/10.1007/s40279-026-02472-x"
+        },
+        {
+          "organisation": "Psychology of Sport and Exercise / PubMed",
+          "title": "Self-determination theory informed research for promoting physical activity",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40383282/"
+        },
+        {
+          "organisation": "Australian Sports Commission — Clearinghouse for Sport",
+          "title": "Sport Performance Psychology",
+          "url": "https://www.ausport.gov.au/clearinghouse/evidence/sport-performance-psychology"
+        }
+      ]
+    },
+    {
+      "id": "IE21",
+      "kk": "Inclusion & Equity in Sport",
+      "domain": "Privacy & respectful support",
+      "difficulty": "Application",
+      "q": "Which action best respects the privacy of a gender-diverse participant?",
+      "options": [
+        "Share the participant's identity with the team so everyone can prepare appropriate support together.",
+        "Ask what support is helpful and avoid pressuring the participant to disclose personal information.",
+        "Require personal details before allowing participation.",
+        "Discuss the participant's identity publicly to promote inclusion."
+      ],
+      "answer": 1,
+      "feedback": "Inclusive practice respects privacy, individual choice and the participant's preferences about what information is shared.",
+      "sources": [
+        {
+          "organisation": "Australian Sports Commission",
+          "title": "Transgender and gender-diverse inclusion",
+          "url": "https://www.ausport.gov.au/integrity_in_sport/transgender_and_gender_diverse_people_in_sport/guidelines/how_can_my_sporting_organisation_be_inclusive"
+        },
+        {
+          "organisation": "Sport Integrity Australia",
+          "title": "Participant Protection Policy overview",
+          "url": "https://www.sportintegrity.gov.au/what-we-do/national-integrity-framework/participant-protection-policy-overview"
+        }
+      ]
+    },
+    {
+      "id": "A1SC31",
+      "kk": "Sociocultural Enablers and Barriers",
+      "domain": "Stimulus interpretation",
+      "difficulty": "Stimulus",
+      "q": "Community profile: club fees are high, many households have limited disposable income, and specialist equipment is required. Which factor is most directly limiting participation?",
+      "options": [
+        "Gender",
+        "Family",
+        "Socioeconomic status",
+        "Peers"
+      ],
+      "answer": 2,
+      "feedback": "High costs combined with limited financial resources indicate socioeconomic status acting as a barrier."
+    },
+    {
+      "id": "A1SC23",
+      "kk": "Sociocultural Enablers and Barriers",
+      "domain": "Community",
+      "difficulty": "Application",
+      "q": "A rural community has one small sports ground but no indoor recreation facility and very few organised programs. How could this affect participation?",
+      "options": [
+        "It would increase participation because fewer choices make decisions easier.",
+        "It would mainly affect gender rather than community access.",
+        "It may act as a community barrier by limiting available opportunities to be active.",
+        "It would remove socioeconomic barriers because scarce facilities would make organised physical activity less expensive for local residents."
+      ],
+      "answer": 2,
+      "feedback": "A lack of local facilities and programs can reduce access and opportunity, making community a barrier."
+    },
+    {
+      "id": "M22",
+      "kk": "Mental Fitness",
+      "domain": "Help-seeking & referral",
+      "difficulty": "Stimulus",
+      "q": "A survey of academy athletes finds that 72% know where to access support, 38% believe asking for help may affect selection, and 31% say they would speak to their coach about a wellbeing concern. Which action would most directly address the identified barrier?",
+      "options": [
+        "Increase training demands.",
+        "Strengthen confidential support processes and reassure athletes that appropriate help-seeking will not unfairly affect selection.",
+        "Require athletes to publicly disclose wellbeing concerns so coaches can monitor every issue affecting selection decisions.",
+        "Remove support services from the academy."
+      ],
+      "answer": 1,
+      "feedback": "Fear of selection consequences is a barrier to help-seeking, so confidential and fair support processes directly address that concern.",
+      "sources": [
+        {
+          "organisation": "Psychology of Sport and Exercise / PubMed",
+          "title": "Athlete mental health help-seeking: systematic review and meta-analysis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38128709/"
+        },
+        {
+          "organisation": "International Olympic Committee / British Journal of Sports Medicine",
+          "title": "Mental health in elite athletes: IOC consensus statement (2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42580854/"
+        },
+        {
+          "organisation": "Australian Institute of Sport",
+          "title": "Mental Health Referral Network",
+          "url": "https://www.ausport.gov.au/ais/MHRN"
+        }
+      ]
+    },
+    {
+      "id": "P19",
+      "kk": "Psychological Skills & Sleep",
+      "domain": "Matching strategies to individual needs",
+      "difficulty": "Application",
+      "q": "An athlete reports low confidence but is not experiencing excessive tension or anxiety. Which strategy would be most appropriate?",
+      "options": [
+        "Increase physiological arousal as much as possible.",
+        "Reduce sleep before competition.",
+        "Ignore the athlete's concerns.",
+        "Use successful imagery and realistic positive self-talk."
+      ],
+      "answer": 3,
+      "feedback": "Imagery and helpful self-talk can reinforce preparation and confidence when low self-belief is the main difficulty.",
+      "sources": [
+        {
+          "organisation": "Exercise and Sports Science Australia / Sports Medicine",
+          "title": "Performance Under Pressure in Sport: An Exercise and Sports Science Australia (ESSA) position statement",
+          "url": "https://link.springer.com/article/10.1007/s40279-026-02472-x"
+        },
+        {
+          "organisation": "Australian Sports Commission — Clearinghouse for Sport",
+          "title": "Sport Performance Psychology",
+          "url": "https://www.ausport.gov.au/clearinghouse/evidence/sport-performance-psychology"
+        }
+      ]
+    },
+    {
+      "id": "GE05",
+      "kk": "Gender Equity in Sport",
+      "domain": "Coaching representation",
+      "difficulty": "Foundation",
+      "q": "What does representation in coaching refer to?",
+      "options": [
+        "How many athletes attend training",
+        "Who holds coaching positions and has opportunities to progress into senior coaching roles",
+        "How much media coverage a competition receives",
+        "How coaches measure fitness"
+      ],
+      "answer": 1,
+      "feedback": "Coaching representation concerns who holds coaching roles and who has genuine opportunities to enter and progress through coaching pathways."
+    }
+  ]
+}
