@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "week": "2026-W52",
+  "timezone": "Australia/Melbourne",
+  "status": "published",
+  "generated_at": "2026-12-20T17:43:19.560540+00:00",
+  "questions": [
+    {
+      "id": "A1AS19",
+      "kk": "Assessment of Physical Activity and Sedentary Behaviour",
+      "domain": "Observation tools",
+      "difficulty": "Application",
+      "q": "What is a limitation of direct observation as an assessment method?",
+      "options": [
+        "It cannot provide reliable information about the setting or context in which activity occurs.",
+        "It always depends on participant memory.",
+        "It can require considerable time and trained observers.",
+        "It cannot record activity intensity."
+      ],
+      "answer": 2,
+      "feedback": "Observation can provide rich objective information, but it can be time-consuming and may require trained observers."
+    },
+    {
+      "id": "GE02",
+      "kk": "Gender Equity in Sport",
+      "domain": "Gender stereotypes",
+      "difficulty": "Foundation",
+      "q": "How can gender stereotypes influence sporting participation?",
+      "options": [
+        "They can shape beliefs about which sports or roles are suitable for particular genders.",
+        "They guarantee that athletes choose sports that match their abilities.",
+        "They affect leadership but not participation.",
+        "They only influence professional sport."
+      ],
+      "answer": 0,
+      "feedback": "Gender stereotypes can affect confidence, aspirations, support and perceptions of belonging, which may influence sporting choices and participation.",
+      "sources": [
+        {
+          "organisation": "Australian Sports Commission",
+          "title": "Socio-cultural factors",
+          "url": "https://www.ausport.gov.au/clearinghouse/evidence/women-in-sport/factors/socio-cultural"
+        }
+      ]
+    },
+    {
+      "id": "A1PT31",
+      "kk": "Prevalence and Trends of Physical Activity, Physical Inactivity and Sedentary Behaviour",
+      "domain": "Stimulus interpretation",
+      "difficulty": "Stimulus",
+      "q": "Data: adults aged 65+ — 33.4% met the guidelines; 40.7% participated in daily physical activity. Which conclusion is supported?",
+      "options": [
+        "Everyone who reported daily physical activity must also have met every component of the physical activity guidelines.",
+        "Daily activity was less common than meeting the guidelines.",
+        "Some older adults were active daily without necessarily meeting every guideline requirement.",
+        "No older adults were regularly active."
+      ],
+      "answer": 2,
+      "feedback": "Daily participation and overall guideline compliance are different measures, so daily activity does not guarantee all requirements were met.",
+      "sources": [
+        {
+          "organisation": "Australian Bureau of Statistics",
+          "title": "Physical activity 2022",
+          "url": "https://www.abs.gov.au/statistics/health/health-conditions-and-risks/physical-activity/2022"
+        },
+        {
+          "organisation": "Australian Bureau of Statistics",
+          "title": "Physical activity 2017–18",
+          "url": "https://www.abs.gov.au/statistics/health/health-conditions-and-risks/physical-activity/2017-18"
+        }
+      ]
+    },
+    {
+      "id": "M10",
+      "kk": "Mental Fitness",
+      "domain": "Social connection",
+      "difficulty": "Application",
+      "q": "A community walking group wants new participants to feel more included. Which strategy is most appropriate?",
+      "options": [
+        "Require every participant to exercise alone throughout the entire program.",
+        "Create welcoming group activities and opportunities for participants to interact.",
+        "Remove all beginner sessions.",
+        "Rank participants according to speed."
+      ],
+      "answer": 1,
+      "feedback": "Meaningful interaction and a shared purpose can strengthen social connection and belonging.",
+      "sources": [
+        {
+          "organisation": "Australian Sports Commission Clearinghouse for Sport",
+          "title": "Social and Mental Wellbeing",
+          "url": "https://www.ausport.gov.au/clearinghouse/evidence/value-and-benefits/social-and-mental-wellbeing"
+        }
+      ]
+    },
+    {
+      "id": "A1HRF13",
+      "kk": "Health-Related Fitness Components",
+      "domain": "Aerobic power",
+      "difficulty": "Application",
+      "q": "Two people complete the same long-distance run. One has a greater proportion of slow-twitch muscle fibres. Which potential advantage is most closely associated with this fibre type?",
+      "options": [
+        "Greater resistance to fatigue and improved ability to sustain aerobic muscular work",
+        "Lower aerobic power because slow-twitch fibres fatigue quickly during continuous activity and cannot sustain repeated contractions",
+        "Greater peak force during a single maximal contraction",
+        "Reduced oxygen use by the working muscles"
+      ],
+      "answer": 0,
+      "feedback": "Slow-twitch fibres are highly oxidative and relatively fatigue-resistant, supporting prolonged aerobic work. Fibre composition does not by itself establish a person’s VO₂max.",
+      "sources": [
+        {
+          "organisation": "PubMed-indexed study",
+          "title": "Relationships between skeletal muscle characteristics and aerobic performance",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4085474/"
+        },
+        {
+          "organisation": "National Center for Biotechnology Information (NCBI Bookshelf)",
+          "title": "Exercise Physiology — muscle fibre types",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK482280/"
+        }
+      ]
+    },
+    {
+      "id": "I08",
+      "kk": "Injuries & Safety",
+      "domain": "Injury prevention & safety",
+      "difficulty": "Foundation",
+      "q": "Which approach is most consistent with safe participation in physical activity?",
+      "options": [
+        "Increase training loads rapidly to improve adaptation.",
+        "Ignore minor warning signs until performance declines.",
+        "Match safety strategies appropriately to activity risks and individual participant needs.",
+        "Use protective equipment as the only injury-prevention strategy available."
+      ],
+      "answer": 2,
+      "feedback": "Safety strategies should match the specific risks of the activity and the individual participant.",
+      "sources": [
+        {
+          "organisation": "Better Health Channel (Victorian Government)",
+          "title": "Exercise safety",
+          "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/exercise-safety"
+        },
+        {
+          "organisation": "Better Health Channel",
+          "title": "Sports injuries",
+          "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/sports-injuries"
+        }
+      ]
+    },
+    {
+      "id": "A1PA08",
+      "kk": "Types of Physical Activity",
+      "domain": "Core classification",
+      "difficulty": "Foundation",
+      "q": "Which activity is most clearly recreational?",
+      "options": [
+        "Walking to work because it is the quickest route",
+        "Cleaning a kitchen as part of household responsibilities",
+        "Completing interval running to improve aerobic fitness",
+        "Surfing during free time for enjoyment and relaxation"
+      ],
+      "answer": 3,
+      "feedback": "Recreational activities are voluntary leisure activities performed during free time for enjoyment, relaxation or personal satisfaction."
+    },
+    {
+      "id": "T34",
+      "kk": "Sports Technology & Media",
+      "domain": "Historical, current & future implications",
+      "difficulty": "Stimulus",
+      "q": "Sports monitoring once relied heavily on stopwatches and written records, while current athletes can use wearable devices and automated analysis. Which future issue is most important to consider as technology develops further?",
+      "options": [
+        "Whether athletes should stop using human judgement entirely once automated systems can process larger amounts of performance data.",
+        "Privacy, fairness, access and the accuracy or bias of automated feedback",
+        "Whether all technology should be banned from sport",
+        "Whether digital tools can replace physical training"
+      ],
+      "answer": 1,
+      "feedback": "Future sports technology may expand opportunities, but ethical safeguards must develop alongside innovation, particularly around privacy, fairness, access and automated decision-making.",
+      "sources": [
+        {
+          "organisation": "Australian Sports Commission",
+          "title": "AI in sport — risks",
+          "url": "https://www.ausport.gov.au/clearinghouse/evidence/artificial-intelligence-in-sport/risks"
+        }
+      ]
+    },
+    {
+      "id": "I33",
+      "kk": "Injuries & Safety",
+      "domain": "Injury prevention & safety",
+      "difficulty": "SAC-style",
+      "q": "An athlete has completed several weeks of intense training and reports high fatigue but no specific injury. Which strategy is most appropriate for reducing injury risk?",
+      "options": [
+        "Increase training volume further.",
+        "Avoid all nutrition following training.",
+        "Allow adequate rest and recovery to manage fatigue.",
+        "Wait until an injury develops before changing the program."
+      ],
+      "answer": 2,
+      "feedback": "Adequate recovery can reduce fatigue and the risk of injuries associated with excessive training load.",
+      "sources": [
+        {
+          "organisation": "Australian Institute of Sport / Australian Sports Commission",
+          "title": "Training load in relation to loading and unloading phases of training",
+          "url": "https://www.ausport.gov.au/ais/position_statements/training-load-in-relation-to-loading-and-unloading-phases-of-training"
+        },
+        {
+          "organisation": "Better Health Channel (Victorian Government)",
+          "title": "Sports injuries",
+          "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/sports-injuries"
+        }
+      ]
+    },
+    {
+      "id": "GE14",
+      "kk": "Gender Equity in Sport",
+      "domain": "Coaching pathways",
+      "difficulty": "Application",
+      "q": "Which strategy would best support more women to progress into senior coaching roles?",
+      "options": [
+        "Provide mentoring, practical experience, accessible development opportunities and transparent recruitment.",
+        "Appoint one woman because representation alone resolves coaching progression barriers.",
+        "Limit coaching courses to current senior coaches.",
+        "Use personal networks to fill vacancies."
+      ],
+      "answer": 0,
+      "feedback": "Effective pathways combine development, experience, mentoring and transparent recruitment based on relevant coaching skills."
+    }
+  ]
+}
