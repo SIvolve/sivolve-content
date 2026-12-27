@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "week": "2026-W53",
+  "timezone": "Australia/Melbourne",
+  "status": "published",
+  "generated_at": "2026-12-27T18:27:15.277564+00:00",
+  "questions": [
+    {
+      "id": "G11",
+      "kk": "Geographic Location",
+      "domain": "Digital access & online coaching",
+      "difficulty": "Application",
+      "q": "Which is the most important limitation of online coaching as a strategy for remote athletes?",
+      "options": [
+        "It guarantees lower performance.",
+        "It prevents athletes from receiving any technical feedback.",
+        "It can only be used by professional athletes.",
+        "It depends on reliable internet, suitable devices and may not replace all practical facilities or face-to-face support."
+      ],
+      "answer": 3,
+      "feedback": "Online coaching can improve access but relies on digital infrastructure and cannot replace every practical session, facility or hands-on support need.",
+      "sources": [
+        {
+          "organisation": "Australian Sports Commission",
+          "title": "Barriers—Sport in Rural and Regional Australia",
+          "url": "https://www.ausport.gov.au/clearinghouse/evidence/sport-in-rural-and-regional-australia/factors/barriers"
+        },
+        {
+          "organisation": "NSW Department of Education",
+          "title": "Guidelines for using live video with students",
+          "url": "https://education.nsw.gov.au/teaching-and-learning/learning-remotely/using-technology/guidelines-for-using-live-video-with-students"
+        }
+      ]
+    },
+    {
+      "id": "A1SEM02",
+      "kk": "Social-Ecological Model",
+      "domain": "Core concepts",
+      "difficulty": "Foundation",
+      "q": "Which component sits at the centre of the Social-Ecological Model?",
+      "options": [
+        "Policy",
+        "Individual",
+        "Physical environment",
+        "Social environment"
+      ],
+      "answer": 1,
+      "feedback": "The individual is positioned at the centre of the model, surrounded by the social environment, physical environment and policy."
+    },
+    {
+      "id": "GE03",
+      "kk": "Gender Equity in Sport",
+      "domain": "Facilities & resources",
+      "difficulty": "Foundation",
+      "q": "Why can training-time allocation be a gender equity issue?",
+      "options": [
+        "Training times affect only spectators.",
+        "All training times provide identical opportunities.",
+        "Less suitable training times can make regular attendance and preparation more difficult for some groups.",
+        "Training schedules are unrelated to participation."
+      ],
+      "answer": 2,
+      "feedback": "The quality and timing of access matter. Repeated allocation of less suitable times can reduce participation, preparation and performance opportunities."
+    },
+    {
+      "id": "A1BEN29",
+      "kk": "Benefits of Regular Participation in Movement",
+      "domain": "Stimulus interpretation",
+      "difficulty": "Stimulus",
+      "q": "Activity reflection: 'Since joining the walking club, I have met people I now see outside the group and I no longer feel as isolated.' Which benefit is best supported by this reflection?",
+      "options": [
+        "Improved social health through stronger relationships and reduced isolation",
+        "Improved physical health through increased bone density",
+        "Improved mental health through faster information processing",
+        "Improved spiritual health through a greater sense of purpose and meaning"
+      ],
+      "answer": 0,
+      "feedback": "The reflection emphasises relationships and reduced isolation, which are social health and wellbeing benefits."
+    },
+    {
+      "id": "GE28",
+      "kk": "Gender Equity in Sport",
+      "domain": "Monitoring & accountability",
+      "difficulty": "Application",
+      "q": "Why should a sporting organisation review gender-equity initiatives over time?",
+      "options": [
+        "Every gender-equity strategy should remain unchanged once introduced because consistency is more important than participant feedback.",
+        "To replace participant feedback with registration numbers.",
+        "Because targets guarantee success without monitoring.",
+        "To determine whether barriers are actually reducing and whether strategies need adjustment."
+      ],
+      "answer": 3,
+      "feedback": "Monitoring helps organisations judge whether actions are working, identify continuing barriers and adjust strategies as circumstances change."
+    },
+    {
+      "id": "A1PBI19",
+      "kk": "Population-Based Physical Activity Initiatives",
+      "domain": "Effectiveness",
+      "difficulty": "Application",
+      "q": "An initiative successfully raises awareness about physical activity but participation does not increase because transport and cost barriers remain. What is the strongest conclusion?",
+      "options": [
+        "Awareness is always sufficient to change behaviour even when major practical barriers to participation remain.",
+        "The initiative should stop collecting data.",
+        "The initiative addresses knowledge but does not adequately address important access barriers.",
+        "The target population should simply become more motivated."
+      ],
+      "answer": 2,
+      "feedback": "Increasing awareness may help, but participation can remain limited when practical barriers such as transport and cost are not addressed."
+    },
+    {
+      "id": "A1BEN03",
+      "kk": "Benefits of Regular Participation in Movement",
+      "domain": "Emotional benefits",
+      "difficulty": "Foundation",
+      "q": "Which outcome is primarily an emotional benefit of regular physical activity?",
+      "options": [
+        "Reduced risk of cardiovascular disease",
+        "Improved ability to solve problems",
+        "Improved ability to recognise and manage emotions",
+        "Greater connection to a community group"
+      ],
+      "answer": 2,
+      "feedback": "Recognising, expressing and managing emotions are central features of emotional health and wellbeing.",
+      "sources": [
+        {
+          "organisation": "Australian Sports Commission",
+          "title": "Social and Mental Wellbeing – Clearinghouse",
+          "url": "https://www.ausport.gov.au/clearinghouse/evidence/value-and-benefits/social-and-mental-wellbeing"
+        }
+      ]
+    },
+    {
+      "id": "A1SEM39",
+      "kk": "Social-Ecological Model",
+      "domain": "SAC-style application",
+      "difficulty": "SAC-style",
+      "q": "An initiative increases activity for some residents but not for others because transport, confidence and family support differ. Which SEM principle is best demonstrated?",
+      "options": [
+        "One strategy affects everyone in exactly the same way, regardless of differences in transport, confidence, family support or local environment",
+        "Only the physical environment influences behaviour.",
+        "Physical activity is shaped by multiple interacting influences that vary between people and contexts.",
+        "Population strategies should avoid adapting to different barriers."
+      ],
+      "answer": 2,
+      "feedback": "The scenario shows that multiple factors interact and that the same strategy can have different effects across people and settings."
+    },
+    {
+      "id": "G33",
+      "kk": "Geographic Location",
+      "domain": "Community partnerships & planning",
+      "difficulty": "Stimulus",
+      "q": "A council survey shows that local teenagers want evening basketball, but the only court has no lighting and buses stop at 6 pm. Which response best addresses the evidence?",
+      "options": [
+        "Build a daytime walking trail without consulting teenagers, even though their stated preference is evening basketball at the existing court.",
+        "Increase basketball fees to reduce demand.",
+        "Improve court lighting and review transport or scheduling options with the community.",
+        "Assume teenagers are not interested in being active."
+      ],
+      "answer": 2,
+      "feedback": "The survey identifies specific environmental and transport barriers. A targeted response should address those barriers directly."
+    },
+    {
+      "id": "A1BEN19",
+      "kk": "Benefits of Regular Participation in Movement",
+      "domain": "Applied classification",
+      "difficulty": "Application",
+      "q": "A person takes part in a weekly dance class and becomes more confident in expressing feelings and coping with mistakes. Which dimension is most directly improved?",
+      "options": [
+        "Physical fitness",
+        "Social connection",
+        "Emotional",
+        "Spiritual wellbeing"
+      ],
+      "answer": 2,
+      "feedback": "Expressing feelings appropriately and coping with mistakes relate to emotional health and wellbeing."
+    }
+  ]
+}
